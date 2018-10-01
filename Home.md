@@ -1,4 +1,4 @@
-# Merge Sort
+# Graphical Representation Of Merge Sort Execution
 
 ## Unsorted Array
 
